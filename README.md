@@ -26,6 +26,7 @@ Rules for this list: free to use (a free tier counts), useful for a beginner, an
 
 ## Excel and Google Sheets
 
+- [Excel formulas for data analysts](https://github.com/SikhoNow/excel-formulas-for-data-analysts): formulas cheatsheet with examples and interview tasks.
 - [Microsoft Excel help and training](https://support.microsoft.com/en-us/excel): official tutorials and function help.
 - [Google Sheets function list](https://support.google.com/docs/table/25273): every Sheets function with syntax.
 - [Exceljet functions](https://exceljet.net/functions): clear examples for hundreds of Excel functions.
@@ -33,6 +34,7 @@ Rules for this list: free to use (a free tier counts), useful for a beginner, an
 
 ## SQL
 
+- [SQL cheatsheet for data analysts](https://github.com/SikhoNow/sql-cheatsheet-for-data-analysts): every common pattern with real outputs.
 - [SQLBolt](https://sqlbolt.com): short interactive lessons in the browser.
 - [SikhoNow SQL practice problems](https://github.com/SikhoNow/sql-practice-problems): 30 problems with Indian business scenarios, hints and tested solutions. [Run them in the browser](https://sikhonow.in/sql-practice).
 - [Kaggle Learn: Intro to SQL](https://www.kaggle.com/learn/intro-to-sql) and [Advanced SQL](https://www.kaggle.com/learn/advanced-sql)
@@ -44,6 +46,7 @@ Rules for this list: free to use (a free tier counts), useful for a beginner, an
 
 ## Python and pandas
 
+- [pandas for data analysts](https://github.com/SikhoNow/pandas-for-data-analysts): 8 executed notebooks, runnable in Colab.
 - [Official Python tutorial](https://docs.python.org/3/tutorial/)
 - [pandas getting started](https://pandas.pydata.org/docs/getting_started/index.html)
 - [Kaggle Learn: Python](https://www.kaggle.com/learn/python) and [pandas](https://www.kaggle.com/learn/pandas)
@@ -52,6 +55,7 @@ Rules for this list: free to use (a free tier counts), useful for a beginner, an
 
 ## Power BI and BI tools
 
+- [Power BI DAX cheatsheet](https://github.com/SikhoNow/power-bi-dax-cheatsheet): modeling, CALCULATE, time intelligence and ready measures.
 - [Microsoft Learn: Power BI](https://learn.microsoft.com/en-us/training/powerplatform/power-bi): free official learning paths.
 - [Power BI documentation](https://learn.microsoft.com/en-us/power-bi/fundamentals/)
 - [DAX function reference](https://learn.microsoft.com/en-us/dax/)
@@ -94,6 +98,7 @@ Rules for this list: free to use (a free tier counts), useful for a beginner, an
 
 ## Practice and interview prep
 
+- [Data analyst interview questions](https://github.com/SikhoNow/data-analyst-interview-questions): 100 questions with model answers.
 - [SikhoNow SQL practice](https://sikhonow.in/sql-practice)
 - [DataLemur](https://datalemur.com): SQL interview questions (free tier).
 - [LeetCode SQL 50](https://leetcode.com/studyplan/top-sql-50/)
